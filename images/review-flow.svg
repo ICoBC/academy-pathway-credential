@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="560" height="520" viewBox="0 0 560 520" role="img" aria-labelledby="rv-t rv-d" xmlns="http://www.w3.org/2000/svg">
+<title id="rv-t">Two reviewers, then a joint decision</title>
+<desc id="rv-d">Your submission goes to two reviewers who score it independently. They then calibrate and agree a joint score. If they agree, the decision and written evaluation follow. If they cannot agree, a third reviewer decides.</desc>
+<defs><marker id="rv-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#02375B"/></marker></defs>
+<g font-family="Open Sans, Arial, sans-serif" font-size="15" text-anchor="middle">
+<rect x="150" y="10" width="260" height="56" rx="8" fill="#F1F5F8" stroke="#02375B" stroke-width="1.5"/>
+<text x="280" y="34" font-weight="700" fill="#02375B">Your submission</text><text x="280" y="54" font-size="13" fill="#4F6576">certificates, project, STAR summary</text>
+<rect x="20" y="110" width="240" height="56" rx="8" fill="#FFFFFF" stroke="#5DCAE7" stroke-width="2.5"/>
+<text x="140" y="134" font-weight="700" fill="#02375B">Reviewer A</text><text x="140" y="154" font-size="13" fill="#4F6576">scores alone with the key</text>
+<rect x="300" y="110" width="240" height="56" rx="8" fill="#FFFFFF" stroke="#5DCAE7" stroke-width="2.5"/>
+<text x="420" y="134" font-weight="700" fill="#02375B">Reviewer B</text><text x="420" y="154" font-size="13" fill="#4F6576">scores alone with the key</text>
+<rect x="150" y="210" width="260" height="56" rx="8" fill="#FFFFFF" stroke="#02375B" stroke-width="1.5"/>
+<text x="280" y="234" font-weight="700" fill="#02375B">Professional discussion</text><text x="280" y="254" font-size="13" fill="#4F6576">identity, STAR interview, questions</text>
+<polygon points="280,300 380,345 280,390 180,345" fill="#FFFFFF" stroke="#02375B" stroke-width="1.5"/>
+<text x="280" y="341" font-weight="700" fill="#02375B">Joint score</text><text x="280" y="360" font-size="13" fill="#4F6576">agreed?</text>
+<rect x="150" y="440" width="260" height="56" rx="8" fill="#FEF0E4" stroke="#F78222" stroke-width="2.5"/>
+<text x="280" y="464" font-weight="700" fill="#02375B">Decision and evaluation</text><text x="280" y="484" font-size="13" fill="#4F6576">credential or feedback</text>
+<rect x="410" y="318" width="140" height="56" rx="8" fill="#F4F8E6" stroke="#B1CF37" stroke-width="2.5"/>
+<text x="480" y="342" font-weight="700" fill="#02375B">Third reviewer</text><text x="480" y="362" font-size="13" fill="#4F6576">decides</text>
+</g>
+<g fill="none" stroke="#02375B" stroke-width="1.5">
+<path d="M220 66V104" marker-end="url(#rv-a)"/><path d="M340 66V104" marker-end="url(#rv-a)"/>
+<path d="M140 166V188H250V204" marker-end="url(#rv-a)"/><path d="M420 166V188H310V204" marker-end="url(#rv-a)"/>
+<path d="M280 266V294" marker-end="url(#rv-a)"/><path d="M280 390V434" marker-end="url(#rv-a)"/>
+<path d="M380 345H404" marker-end="url(#rv-a)"/><path d="M480 374V468H416" marker-end="url(#rv-a)"/>
+</g>
+<g font-family="Open Sans, Arial, sans-serif" font-size="13" fill="#4F6576"><text x="292" y="416">yes</text><text x="384" y="336">no</text></g>
+</svg>
