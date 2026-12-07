@@ -18,11 +18,11 @@ blockquote { border-left: 4px solid var(--icobc-orange); background: var(--icobc
 
 # The ICoBC Academy pathway credential
 
-> Complete a learning pathway, carry out its practice project and let two independent experts assess your competences. You receive a verifiable Open Badges 3.0 credential, valid for 3 years, and a written expert evaluation of your project. €1,080 plus VAT per pathway (€1,285.20 including 19% German VAT).
+> **Pilot proposal, not yet offered.** ICoBC plans an invitation-only, non-commercial pilot with one pathway. Planned model: complete a learning pathway, carry out its practice project and let two independent experts assess your competences, for a verifiable Open Badges 3.0 credential (planned validity 3 years) and a written expert evaluation of your project. No fee has been set. A commercial offer would need a business case, legal and tax clarification and the formal approvals of the association. Everything here is a draft for discussion.
 
 Website: <https://academy.icobc.net/verifiable-credentials/> · Licence: CC BY 4.0
 
-## What you get
+## What the credential would give you
 
 - **A verifiable credential.** A signed Open Badges 3.0 credential (W3C Verifiable Credentials), valid for 3 years. Anyone can check issuer, signature and status, and you can keep it in a digital wallet.
 - **An expert evaluation of your project.** Two independent experts evaluate a project you carried out. You receive their written evaluation per competency: what you showed, at which level, and with which evidence. It works like a qualified reference for real work.
@@ -44,7 +44,7 @@ Website: <https://academy.icobc.net/verifiable-credentials/> · Licence: CC BY 4
 | What it shows | You passed the final check of one course (80% or more, 2 attempts) | Two experts confirmed your competences across a whole pathway, based on a real project |
 | Form | PDF created in your browser; not verifiable | Signed Open Badges 3.0 credential with the written expert evaluation |
 | Valid for | 12 months; renew free of charge | 3 years |
-| Price | Free | €1,080 plus VAT |
+| Price | Free | No price set; pilot on invitation, non-commercial |
 
 ## Pathways, projects and evaluation keys
 
@@ -102,9 +102,9 @@ Competency-based interviews ask for real examples. You submit a STAR summary of 
 | **Action** | Wrote claims and criteria, built rubrics with assessors, aligned outcomes to ESCO and the EQF, piloted with 40 learners. |
 | **Result** | Both credentials issued; credit recognition agreed; rubric revised after moderation data. |
 
-## Become a reviewer
+## Reviewer conditions (draft)
 
-Academy reviewers meet the requirements for ICoBC Lead Reviewers:
+No reviewers are appointed yet. The draft conditions follow the requirements for ICoBC Lead Reviewers:
 
 - individual member of ICoBC
 - at least 7 years of professional experience in digital credentialing, micro-credentials or quality assurance frameworks
@@ -112,7 +112,7 @@ Academy reviewers meet the requirements for ICoBC Lead Reviewers:
 - experience with different educational and corporate systems
 - ICoBC Reviewer Training and calibration workshop (pathway PW09)
 
-plus practice at or above the level of the pathway they assess, the Academy assessor briefing, and strict separation of roles: no assessment of anyone they trained, advised, employed or managed in the last 24 months. Apply: <mailto:applications@icobc.net>
+plus practice at or above the level of the pathway they assess, the Academy assessor briefing, and strict separation of roles: no assessment of anyone they trained, advised, employed or managed in the last 24 months. Exploratory conversations: <mailto:info@icobc.net>. This is not an application and creates no appointment, commitment or payment.
 
 ## Check your understanding
 
@@ -147,7 +147,7 @@ Criteria cannot compensate for each other, because the credential states each co
 
 **Why is the free PDF not enough?**
 
-The PDF is created in your browser. ICoBC keeps no record of it, so nobody can confirm that it is genuine or that it belongs to you. It shows that you passed a course; it does not show that you can apply what you learned. The pathway credential does both: two experts check you and your project, and ICoBC signs the result.
+The PDF is created in your browser. ICoBC keeps no record of it, so nobody can confirm that it is genuine or that it belongs to you. It shows that you passed a course; it does not show that you can apply what you learned. The planned pathway credential would do both: two experts check you and your project, and ICoBC signs the result.
 
 **Why only for complete learning pathways?**
 
@@ -159,11 +159,11 @@ Every pathway has a defined practice project: a real piece of work that you carr
 
 **How long are course certificates valid?**
 
-12 months from the date of issue. Every certificate you submit must be no older than 12 months on the day you submit your pathway. When a certificate is due, open the course again and renew it free of charge by passing the final check.
+12 months from the date of issue. Every certificate you present for the pathway pilot must be no older than 12 months on that day. When a certificate is due, open the course again and renew it free of charge by passing the final check.
 
-**How long is the pathway credential valid?**
+**How long would the pathway credential be valid?**
 
-3 years from the date of issue. The validity and the revocation status are part of the signed credential. Before it expires, you can renew it with evidence of continued practice.
+In the current draft, 3 years from the date of issue. The validity and the revocation status are part of the signed credential. Before it expires, you can renew it with evidence of continued practice.
 
 **Who assesses my project?**
 
@@ -179,19 +179,19 @@ A 60-minute video call with both reviewers. It starts with the identity check. M
 
 **What does it cost?**
 
-€1,080 plus VAT per pathway assessment (€1,285.20 including 19% German VAT). Businesses in other EU countries with a valid VAT ID are invoiced without German VAT (reverse charge). The fee covers the admission check, two reviewers, a third reviewer if needed, the professional discussion, the written evaluation, one targeted resubmission and the credential.
+Nothing at the moment. The pathway credential is a pilot proposal and is not offered yet. The first step is an invitation-only, non-commercial pilot with one pathway. ICoBC has not decided on a commercial offer and has set no price. A commercial offer would first need a business case, legal and tax clarification and the formal approvals of the association.
 
 **What if I do not pass?**
 
-You receive a written evaluation with your score and the reason for every criterion. You can resubmit the criteria that are not yet met once, within 6 months, at no extra cost. The same reviewers assess the resubmission.
+You receive a written evaluation with your score and the reason for every criterion. You can resubmit the criteria that are not yet met once, within 6 months. The same reviewers assess the resubmission.
 
 **Can I use the result in a job interview?**
 
 Yes. The expert evaluation describes your project as Situation, Task, Action and Result and confirms the competencies you showed. It is a ready example for competency-based interviews, and the employer can verify the credential that refers to it.
 
-**Can my employer pay?**
+**Is the pathway credential available yet?**
 
-Yes. Give the organisation's name, invoice address and, for companies in other EU countries, the VAT ID. We then invoice the organisation. For groups of employees, ask us for a group process.
+No. ICoBC is developing it and plans an invitation-only pilot with one pathway. You can register your interest on the pilot page. This creates no obligation and no entitlement, and nobody is guaranteed a place.
 
 **Where can I keep my credential?**
 
